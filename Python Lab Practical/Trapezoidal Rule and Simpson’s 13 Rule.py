@@ -22,7 +22,6 @@ exact = np.pi / 4
 
 i_trap = trapezoidal(a, b, n)
 i_simp = simpson13(a, b, n)
-
 print(f"Exact Analytical Integral (pi/4): {exact:.6f}")
 print(f"Trapezoidal Rule (n={n}): {i_trap:.6f} | Error: {abs(i_trap - exact):.6f}")
 print(f"Simpson's 1/3 Rule (n={n}): {i_simp:.6f} | Error: {abs(i_simp - exact):.6f}")
